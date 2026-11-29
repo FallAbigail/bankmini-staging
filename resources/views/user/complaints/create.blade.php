@@ -90,7 +90,7 @@
                             <div class="relative">
                                 <input type="email" id="email" name="email"
                                     value="{{ old('email', auth()->user()->email ?? '') }}" required
-                                    class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all">
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-black transition-all">
                                 <div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none">
                                     <i class="ph ph-envelope text-gray-400"></i>
                                 </div>
