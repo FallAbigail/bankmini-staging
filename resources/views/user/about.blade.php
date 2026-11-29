@@ -2,10 +2,9 @@
 
 @section('content')
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 
-        <div class="overflow-hidden h-screen relative bg-gray-100 flex flex-col" style="font-family: 'Poppins', sans-serif;">
+        <div class="overflow-hidden h-screen relative bg-gray-100 flex flex-col">
             <!-- Floating Bubbles for Mobile Navigation -->
             <div class="fixed bottom-6 left-0 right-0 flex justify-center space-x-3 z-20 md:hidden bubble-nav">
                 @for ($i = 0; $i < 7; $i++)

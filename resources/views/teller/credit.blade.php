@@ -42,8 +42,9 @@
         </div>
 
         <div>
-            <labelRegistry for="description" class="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-1">Deskripsi</labelRegistry>
+            <label for="description" class="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-1">Deskripsi</label>
             <textarea id="description" name="description" rows="4" required
+                data-text-case="sentence"
                 class="w-full rounded-md bg-white dark:bg-gray-700 text-gray-900 dark:text-white border border-gray-300 dark:border-gray-600 px-4 py-3 resize-none focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
         </div>
 

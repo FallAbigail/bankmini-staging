@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Layout</title>
    <script src="https://cdn.tailwindcss.com"></script>
+   @include('shared.inter-font')
 </head>
 <body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-white">
 
@@ -73,6 +74,8 @@
             @yield('content')
         </main>
     </div>
+
+    @include('shared.normalize-text-fields')
 
 </body>
 </html>

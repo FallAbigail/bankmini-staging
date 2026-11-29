@@ -4,6 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use App\Support\TextCase;
 
 class Transaction extends Model
 {
@@ -15,6 +16,11 @@ class Transaction extends Model
         'description',
         'amount',
     ];
+
+    public function setDescriptionAttribute(?string $value): void
+    {
+        $this->attributes['description'] = TextCase::sentence($value);
+    }
 
     // Relasi ke model User (nasabah)
     public function user()

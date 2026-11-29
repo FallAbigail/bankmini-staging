@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Teller Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    @include('shared.inter-font')
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
 </head>
@@ -95,5 +96,6 @@
             }
         });
     </script>
+    @include('shared.normalize-text-fields')
 </body>
 </html>

@@ -67,7 +67,7 @@
 
         <div>
             <label for="description" class="block text-sm font-medium mb-2 text-gray-700 dark:text-gray-300">Deskripsi <span class="text-red-500">*</span></label>
-            <textarea id="description" name="description" rows="3" required maxlength="255"
+            <textarea id="description" name="description" rows="3" required maxlength="255" data-text-case="sentence"
                 class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-blue-500 focus:outline-none transition">{{ old('description', $transaction->description) }}</textarea>
             <p class="text-xs text-gray-400 mt-1">Contoh: menabung, Transaksi Debit, ditarik, dll.</p>
         </div>

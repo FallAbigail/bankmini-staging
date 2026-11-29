@@ -7,13 +7,9 @@
   <title>Bank Mini SMK BPPI - Solusi Menabung Digital Sekolah</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  @include('shared.inter-font')
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
   <style>
-    body {
-      font-family: 'Poppins', sans-serif;
-    }
-
     .gradient-bg {
       background: linear-gradient(135deg, #0466c8 0%, #0353a4 100%);
     }
